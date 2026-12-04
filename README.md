@@ -1,5 +1,7 @@
 # bom-compare-go
 
+[![ci](https://github.com/andrew-myers-collab/bom-compare-go/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/bom-compare-go/actions/workflows/ci.yml)
+
 When a bill of material (BOM) changes between two revisions, people compare spreadsheets by eye. They miss quantity changes deep in the structure, shared parts that change in two places, and cost effects at the top level. `bom-compare-go` reads two snapshots of a multi-level BOM and its item master. It lists added, removed, and changed lines and items, shows where-used paths, compares extended quantities and cost roll-ups, and finds cycles that make a structure impossible to explode. It lists differences only. It is not a change record and it does not approve a change.
 
 This is a Go port of the Python tool `bom-compare`. It has the same rules, rule IDs, rounding, report fields, and exit codes. Its tests compare its output with golden files that the original made from the same synthetic data.
