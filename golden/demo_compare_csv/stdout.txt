@@ -1,0 +1,23 @@
+code,kind,key,field,old,new
+C001,line,DEMO-2002 > DEMO-3007,qty,,4
+C001,line,DEMO-2003 > DEMO-3009,qty,,3
+C002,line,DEMO-2001 > DEMO-3004,qty,2,
+C003,line,DEMO-2001 > DEMO-3001,qty,4,6
+C005,line,DEMO-2003 > DEMO-3002,find_no,20,30
+C010,item,DEMO-3003,rev,B,C
+C011,item,DEMO-2002,description,Demo bracket,Demo bracket Mk2
+C012,item,DEMO-3006,unit_cost,1.2500,1.4000
+M001,multi,DEMO-1000 / DEMO-3007,ext_qty,,8
+M001,multi,DEMO-1000 / DEMO-3009,ext_qty,,3
+M003,multi,DEMO-1000 / DEMO-3001,ext_qty,8,10
+M003,multi,DEMO-1000 / DEMO-3004,ext_qty,8,6
+
+top,old_cost,new_cost,delta
+DEMO-1000,59.8100,67.7700,+7.9600
+
+top,item,qty_effect,price_effect,total
+DEMO-1000,DEMO-3007,+0.0000,+7.2000,+7.2000
+DEMO-1000,DEMO-3004,-1.5000,+0.0000,-1.5000
+DEMO-1000,DEMO-3006,+0.0000,+1.5000,+1.5000
+DEMO-1000,DEMO-3009,+0.0000,+0.6000,+0.6000
+DEMO-1000,DEMO-3001,+0.1600,+0.0000,+0.1600

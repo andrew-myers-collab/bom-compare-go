@@ -1,0 +1,1 @@
+check samples/cycle --format json

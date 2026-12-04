@@ -1,0 +1,10 @@
+# Build output
+/bom-compare-go
+*.exe
+*.test
+*.out
+demo-output.txt
+
+# Python cache from golden/make_golden.py
+__pycache__/
+*.pyc

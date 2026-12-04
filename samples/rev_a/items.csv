@@ -1,0 +1,12 @@
+item,rev,description,uom,make_buy,unit_cost
+DEMO-1000,A,Demo top assembly,EA,make,10.0000
+DEMO-2001,A,Demo frame,EA,make,5.5000
+DEMO-2002,A,Demo bracket,EA,make,4.2500
+DEMO-2003,A,Demo cover,EA,make,3.0000
+DEMO-3001,B,Hex screw M4x10,EA,buy,0.0800
+DEMO-3002,A,Demo washer,EA,buy,0.4500
+DEMO-3003,B,Demo clip,EA,buy,2.1000
+DEMO-3004,A,Demo pin,EA,buy,0.7500
+DEMO-3005,A,Demo plate,EA,buy,0.3200
+DEMO-3006,A,Demo spring,EA,buy,1.2500
+DEMO-3008,A,Demo nut,EA,buy,0.1500

@@ -1,0 +1,33 @@
+{
+  "item": "DEMO-3001",
+  "snapshot": "samples/rev_b",
+  "paths": [
+    {
+      "text": "DEMO-3001 <(2) DEMO-2002 <(2) DEMO-1000",
+      "items": [
+        "DEMO-3001",
+        "DEMO-2002",
+        "DEMO-1000"
+      ],
+      "qtys": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "text": "DEMO-3001 <(6) DEMO-2001 <(1) DEMO-1000",
+      "items": [
+        "DEMO-3001",
+        "DEMO-2001",
+        "DEMO-1000"
+      ],
+      "qtys": [
+        "6",
+        "1"
+      ]
+    }
+  ],
+  "extended_qty": {
+    "DEMO-1000": "10"
+  }
+}

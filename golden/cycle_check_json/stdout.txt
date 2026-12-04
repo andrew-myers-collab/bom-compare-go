@@ -1,0 +1,17 @@
+{
+  "snapshot": "samples/cycle",
+  "findings": [
+    {
+      "code": "B020",
+      "severity": "error",
+      "key": "DEMO-2001 > DEMO-2005 > DEMO-2001",
+      "message": "cycle"
+    },
+    {
+      "code": "B020",
+      "severity": "error",
+      "key": "DEMO-3008 > DEMO-3008",
+      "message": "cycle"
+    }
+  ]
+}

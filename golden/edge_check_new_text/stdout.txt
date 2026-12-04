@@ -1,0 +1,4 @@
+B024 warning DEMO-1100 > DEMO-2101  line uom BX differs from item uom EA
+B024 warning DEMO-2100 > DEMO-3100  line uom FT differs from item uom EA
+B025 warning DEMO-3103  make item has no child lines
+B027 info    DEMO-3103  item is on no BOM line

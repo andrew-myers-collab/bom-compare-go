@@ -1,0 +1,5 @@
+item,rev,description,uom,make_buy,unit_cost
+DEMO-1000,A,Demo top assembly,EA,make,10.0000
+DEMO-2001,A,Demo frame,EA,make,5.5000
+DEMO-2005,A,Demo loop part,EA,make,1.0000
+DEMO-3008,A,Demo self part,EA,make,0.1500

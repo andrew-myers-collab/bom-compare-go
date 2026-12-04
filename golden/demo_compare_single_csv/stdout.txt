@@ -1,0 +1,9 @@
+code,kind,key,field,old,new
+C001,line,DEMO-2002 > DEMO-3007,qty,,4
+C001,line,DEMO-2003 > DEMO-3009,qty,,3
+C002,line,DEMO-2001 > DEMO-3004,qty,2,
+C003,line,DEMO-2001 > DEMO-3001,qty,4,6
+C005,line,DEMO-2003 > DEMO-3002,find_no,20,30
+C010,item,DEMO-3003,rev,B,C
+C011,item,DEMO-2002,description,Demo bracket,Demo bracket Mk2
+C012,item,DEMO-3006,unit_cost,1.2500,1.4000

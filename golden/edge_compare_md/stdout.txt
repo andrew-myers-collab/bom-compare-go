@@ -1,0 +1,79 @@
+# BOM compare
+
+Old: `golden/inputs/edge_old`  
+New: `golden/inputs/edge_new`
+
+## Structure findings (old)
+
+| code | severity | key | message |
+|---|---|---|---|
+| B021 | error | DEMO-2100 > DEMO-9999 | not in items.csv: DEMO-9999 (row 9) |
+| B022 | error | DEMO-1100 > DEMO-3101 | qty '0' is not a decimal above 0 (row 10) |
+| B023 | warning | DEMO-2100 > DEMO-3101 | 2 lines with the same parent and child; qty summed |
+| B025 | warning | DEMO-3103 | make item has no child lines |
+| B026 | warning | DEMO-2101 | buy item has child lines |
+| B027 | info | DEMO-3103 | item is on no BOM line |
+
+## Structure findings (new)
+
+| code | severity | key | message |
+|---|---|---|---|
+| B024 | warning | DEMO-1100 > DEMO-2101 | line uom BX differs from item uom EA |
+| B024 | warning | DEMO-2100 > DEMO-3100 | line uom FT differs from item uom EA |
+| B025 | warning | DEMO-3103 | make item has no child lines |
+| B027 | info | DEMO-3103 | item is on no BOM line |
+
+## Single-level changes
+
+| code | kind | key | field | old | new |
+|---|---|---|---|---|---|
+| C001 | line | DEMO-1200 > DEMO-2100 | qty |  | 0.5 |
+| C001 | line | DEMO-1200 > DEMO-3101 | qty |  | 2 |
+| C002 | line | DEMO-1100 > DEMO-3102 | qty | 1 |  |
+| C003 | line | DEMO-2100 > DEMO-3100 | qty | 0.000001 | 0.000002 |
+| C004 | line | DEMO-1100 > DEMO-2101 | uom | EA | BX |
+| C005 | line | DEMO-2100 > DEMO-3101 | find_no | 20 |  |
+| C010 | item | DEMO-1100 | rev | A | B |
+| C011 | item | DEMO-2100 | description | Demo sub | Demo sub – v2 |
+| C012 | item | DEMO-3101 | unit_cost | 0.5000 | 0.5001 |
+| C013 | item | DEMO-2101 | make_buy | buy | make |
+| C014 | item | DEMO-3100 | uom | FT | EA |
+
+## Multi-level changes: top DEMO-1100
+
+| code | kind | key | field | old | new |
+|---|---|---|---|---|---|
+| M002 | multi | DEMO-1100 / DEMO-3102 | ext_qty | 1 |  |
+| M003 | multi | DEMO-1100 / DEMO-3100 | ext_qty | 0.000001 | 0.000002 |
+
+## Multi-level changes: top DEMO-1200
+
+| code | kind | key | field | old | new |
+|---|---|---|---|---|---|
+| M001 | multi | DEMO-1200 / DEMO-1200 | ext_qty |  | 1 |
+| M001 | multi | DEMO-1200 / DEMO-2100 | ext_qty |  | 0.5 |
+| M001 | multi | DEMO-1200 / DEMO-3100 | ext_qty |  | 0.000001 |
+| M001 | multi | DEMO-1200 / DEMO-3101 | ext_qty |  | 3.75 |
+
+## Roll-up: top DEMO-1100
+
+`DEMO-1100  old 6.9584  new 4.9587  delta -1.9997`
+
+| item | qty_effect | price_effect | total |
+|---|---|---|---|
+| DEMO-3102 | -2.0000 | +0.0000 | -2.0000 |
+| DEMO-3101 | +0.0000 | +0.0003 | +0.0003 |
+| DEMO-3100 | +0.0000 | +0.0000 | +0.0000 |
+
+## Roll-up: top DEMO-1200
+
+`DEMO-1200  old 0.0000  new 9.0419  delta +9.0419`
+
+| item | qty_effect | price_effect | total |
+|---|---|---|---|
+| DEMO-1200 | +0.0000 | +7.0000 | +7.0000 |
+| DEMO-3101 | +0.0000 | +1.8752 | +1.8752 |
+| DEMO-2100 | +0.0000 | +0.1667 | +0.1667 |
+| DEMO-3100 | +0.0000 | +0.0000 | +0.0000 |
+
+Changes: 17

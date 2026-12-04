@@ -1,0 +1,22 @@
+{
+  "old": "samples/rev_a",
+  "new": "samples/rev_a",
+  "findings": {
+    "old": [],
+    "new": []
+  },
+  "changes": [],
+  "multi": {
+    "DEMO-1000": []
+  },
+  "rollup": [
+    {
+      "top": "DEMO-1000",
+      "old_cost": "59.8100",
+      "new_cost": "59.8100",
+      "delta": "+0.0000",
+      "items": []
+    }
+  ],
+  "change_count": 0
+}

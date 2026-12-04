@@ -1,0 +1,1 @@
+explode golden/inputs/edge_old --top DEMO-1100 --format csv

@@ -1,0 +1,164 @@
+{
+  "old": "samples/rev_a",
+  "new": "samples/rev_b",
+  "findings": {
+    "old": [],
+    "new": [
+      {
+        "code": "B024",
+        "severity": "warning",
+        "key": "DEMO-2003 > DEMO-3009",
+        "message": "line uom FT differs from item uom EA"
+      },
+      {
+        "code": "B027",
+        "severity": "info",
+        "key": "DEMO-3099",
+        "message": "item is on no BOM line"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "code": "C001",
+      "kind": "line",
+      "key": "DEMO-2002 > DEMO-3007",
+      "field": "qty",
+      "old": null,
+      "new": "4"
+    },
+    {
+      "code": "C001",
+      "kind": "line",
+      "key": "DEMO-2003 > DEMO-3009",
+      "field": "qty",
+      "old": null,
+      "new": "3"
+    },
+    {
+      "code": "C002",
+      "kind": "line",
+      "key": "DEMO-2001 > DEMO-3004",
+      "field": "qty",
+      "old": "2",
+      "new": null
+    },
+    {
+      "code": "C003",
+      "kind": "line",
+      "key": "DEMO-2001 > DEMO-3001",
+      "field": "qty",
+      "old": "4",
+      "new": "6"
+    },
+    {
+      "code": "C005",
+      "kind": "line",
+      "key": "DEMO-2003 > DEMO-3002",
+      "field": "find_no",
+      "old": "20",
+      "new": "30"
+    },
+    {
+      "code": "C010",
+      "kind": "item",
+      "key": "DEMO-3003",
+      "field": "rev",
+      "old": "B",
+      "new": "C"
+    },
+    {
+      "code": "C011",
+      "kind": "item",
+      "key": "DEMO-2002",
+      "field": "description",
+      "old": "Demo bracket",
+      "new": "Demo bracket Mk2"
+    },
+    {
+      "code": "C012",
+      "kind": "item",
+      "key": "DEMO-3006",
+      "field": "unit_cost",
+      "old": "1.2500",
+      "new": "1.4000"
+    }
+  ],
+  "multi": {
+    "DEMO-1000": [
+      {
+        "code": "M001",
+        "kind": "multi",
+        "key": "DEMO-1000 / DEMO-3007",
+        "field": "ext_qty",
+        "old": null,
+        "new": "8"
+      },
+      {
+        "code": "M001",
+        "kind": "multi",
+        "key": "DEMO-1000 / DEMO-3009",
+        "field": "ext_qty",
+        "old": null,
+        "new": "3"
+      },
+      {
+        "code": "M003",
+        "kind": "multi",
+        "key": "DEMO-1000 / DEMO-3001",
+        "field": "ext_qty",
+        "old": "8",
+        "new": "10"
+      },
+      {
+        "code": "M003",
+        "kind": "multi",
+        "key": "DEMO-1000 / DEMO-3004",
+        "field": "ext_qty",
+        "old": "8",
+        "new": "6"
+      }
+    ]
+  },
+  "rollup": [
+    {
+      "top": "DEMO-1000",
+      "old_cost": "59.8100",
+      "new_cost": "67.7700",
+      "delta": "+7.9600",
+      "items": [
+        {
+          "item": "DEMO-3007",
+          "qty_effect": "+0.0000",
+          "price_effect": "+7.2000",
+          "total": "+7.2000"
+        },
+        {
+          "item": "DEMO-3004",
+          "qty_effect": "-1.5000",
+          "price_effect": "+0.0000",
+          "total": "-1.5000"
+        },
+        {
+          "item": "DEMO-3006",
+          "qty_effect": "+0.0000",
+          "price_effect": "+1.5000",
+          "total": "+1.5000"
+        },
+        {
+          "item": "DEMO-3009",
+          "qty_effect": "+0.0000",
+          "price_effect": "+0.6000",
+          "total": "+0.6000"
+        },
+        {
+          "item": "DEMO-3001",
+          "qty_effect": "+0.1600",
+          "price_effect": "+0.0000",
+          "total": "+0.1600"
+        }
+      ]
+    }
+  ],
+  "change_count": 12
+}

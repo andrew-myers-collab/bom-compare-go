@@ -1,0 +1,12 @@
+== structure findings: samples/rev_a ==
+(none)
+== structure findings: samples/rev_a ==
+(none)
+== single-level changes ==
+(none)
+== multi-level changes: top DEMO-1000 ==
+(none)
+== roll-up: top DEMO-1000 ==
+DEMO-1000  old 59.8100  new 59.8100  delta +0.0000
+(no cost effect)
+changes: 0

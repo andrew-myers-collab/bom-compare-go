@@ -1,0 +1,1 @@
+compare samples/rev_a samples/rev_b --multi --rollup --format json

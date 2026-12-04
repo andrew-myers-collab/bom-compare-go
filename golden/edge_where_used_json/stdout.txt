@@ -1,0 +1,56 @@
+{
+  "item": "DEMO-3101",
+  "snapshot": "golden/inputs/edge_new",
+  "paths": [
+    {
+      "text": "DEMO-3101 <(1) DEMO-2101 <(3) DEMO-1100",
+      "items": [
+        "DEMO-3101",
+        "DEMO-2101",
+        "DEMO-1100"
+      ],
+      "qtys": [
+        "1",
+        "3"
+      ]
+    },
+    {
+      "text": "DEMO-3101 <(2) DEMO-1200",
+      "items": [
+        "DEMO-3101",
+        "DEMO-1200"
+      ],
+      "qtys": [
+        "2"
+      ]
+    },
+    {
+      "text": "DEMO-3101 <(3.5) DEMO-2100 <(0.5) DEMO-1200",
+      "items": [
+        "DEMO-3101",
+        "DEMO-2100",
+        "DEMO-1200"
+      ],
+      "qtys": [
+        "3.5",
+        "0.5"
+      ]
+    },
+    {
+      "text": "DEMO-3101 <(3.5) DEMO-2100 <(1) DEMO-1100",
+      "items": [
+        "DEMO-3101",
+        "DEMO-2100",
+        "DEMO-1100"
+      ],
+      "qtys": [
+        "3.5",
+        "1"
+      ]
+    }
+  ],
+  "extended_qty": {
+    "DEMO-1100": "6.5",
+    "DEMO-1200": "3.75"
+  }
+}

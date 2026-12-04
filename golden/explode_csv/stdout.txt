@@ -1,0 +1,15 @@
+level,item,rev,qty,ext_qty,uom,description
+0,DEMO-1000,A,1,1,EA,Demo top assembly
+1,DEMO-2001,A,1,1,EA,Demo frame
+2,DEMO-3001,B,6,6,EA,Hex screw M4x10
+2,DEMO-3005,A,1,1,EA,Demo plate
+1,DEMO-2002,A,2,2,EA,Demo bracket Mk2
+2,DEMO-3001,B,2,4,EA,Hex screw M4x10
+2,DEMO-3003,C,3,6,EA,Demo clip
+2,DEMO-3006,A,5,10,EA,Demo spring
+2,DEMO-3007,B,4,8,EA,Demo spacer
+1,DEMO-2003,A,1,1,EA,Demo cover
+2,DEMO-3004,A,6,6,EA,Demo pin
+2,DEMO-3002,A,1,1,EA,Demo washer
+2,DEMO-3008,A,2,2,EA,Demo nut
+2,DEMO-3009,A,3,3,EA,Demo cable

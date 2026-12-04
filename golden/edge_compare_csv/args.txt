@@ -1,0 +1,1 @@
+compare golden/inputs/edge_old golden/inputs/edge_new --multi --rollup --format csv

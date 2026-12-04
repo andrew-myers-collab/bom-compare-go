@@ -1,0 +1,275 @@
+{
+  "old": "golden/inputs/edge_old",
+  "new": "golden/inputs/edge_new",
+  "findings": {
+    "old": [
+      {
+        "code": "B021",
+        "severity": "error",
+        "key": "DEMO-2100 > DEMO-9999",
+        "message": "not in items.csv: DEMO-9999 (row 9)"
+      },
+      {
+        "code": "B022",
+        "severity": "error",
+        "key": "DEMO-1100 > DEMO-3101",
+        "message": "qty '0' is not a decimal above 0 (row 10)"
+      },
+      {
+        "code": "B023",
+        "severity": "warning",
+        "key": "DEMO-2100 > DEMO-3101",
+        "message": "2 lines with the same parent and child; qty summed"
+      },
+      {
+        "code": "B025",
+        "severity": "warning",
+        "key": "DEMO-3103",
+        "message": "make item has no child lines"
+      },
+      {
+        "code": "B026",
+        "severity": "warning",
+        "key": "DEMO-2101",
+        "message": "buy item has child lines"
+      },
+      {
+        "code": "B027",
+        "severity": "info",
+        "key": "DEMO-3103",
+        "message": "item is on no BOM line"
+      }
+    ],
+    "new": [
+      {
+        "code": "B024",
+        "severity": "warning",
+        "key": "DEMO-1100 > DEMO-2101",
+        "message": "line uom BX differs from item uom EA"
+      },
+      {
+        "code": "B024",
+        "severity": "warning",
+        "key": "DEMO-2100 > DEMO-3100",
+        "message": "line uom FT differs from item uom EA"
+      },
+      {
+        "code": "B025",
+        "severity": "warning",
+        "key": "DEMO-3103",
+        "message": "make item has no child lines"
+      },
+      {
+        "code": "B027",
+        "severity": "info",
+        "key": "DEMO-3103",
+        "message": "item is on no BOM line"
+      }
+    ]
+  },
+  "changes": [
+    {
+      "code": "C001",
+      "kind": "line",
+      "key": "DEMO-1200 > DEMO-2100",
+      "field": "qty",
+      "old": null,
+      "new": "0.5"
+    },
+    {
+      "code": "C001",
+      "kind": "line",
+      "key": "DEMO-1200 > DEMO-3101",
+      "field": "qty",
+      "old": null,
+      "new": "2"
+    },
+    {
+      "code": "C002",
+      "kind": "line",
+      "key": "DEMO-1100 > DEMO-3102",
+      "field": "qty",
+      "old": "1",
+      "new": null
+    },
+    {
+      "code": "C003",
+      "kind": "line",
+      "key": "DEMO-2100 > DEMO-3100",
+      "field": "qty",
+      "old": "0.000001",
+      "new": "0.000002"
+    },
+    {
+      "code": "C004",
+      "kind": "line",
+      "key": "DEMO-1100 > DEMO-2101",
+      "field": "uom",
+      "old": "EA",
+      "new": "BX"
+    },
+    {
+      "code": "C005",
+      "kind": "line",
+      "key": "DEMO-2100 > DEMO-3101",
+      "field": "find_no",
+      "old": "20",
+      "new": ""
+    },
+    {
+      "code": "C010",
+      "kind": "item",
+      "key": "DEMO-1100",
+      "field": "rev",
+      "old": "A",
+      "new": "B"
+    },
+    {
+      "code": "C011",
+      "kind": "item",
+      "key": "DEMO-2100",
+      "field": "description",
+      "old": "Demo sub",
+      "new": "Demo sub \u2013 v2"
+    },
+    {
+      "code": "C012",
+      "kind": "item",
+      "key": "DEMO-3101",
+      "field": "unit_cost",
+      "old": "0.5000",
+      "new": "0.5001"
+    },
+    {
+      "code": "C013",
+      "kind": "item",
+      "key": "DEMO-2101",
+      "field": "make_buy",
+      "old": "buy",
+      "new": "make"
+    },
+    {
+      "code": "C014",
+      "kind": "item",
+      "key": "DEMO-3100",
+      "field": "uom",
+      "old": "FT",
+      "new": "EA"
+    }
+  ],
+  "multi": {
+    "DEMO-1100": [
+      {
+        "code": "M002",
+        "kind": "multi",
+        "key": "DEMO-1100 / DEMO-3102",
+        "field": "ext_qty",
+        "old": "1",
+        "new": null
+      },
+      {
+        "code": "M003",
+        "kind": "multi",
+        "key": "DEMO-1100 / DEMO-3100",
+        "field": "ext_qty",
+        "old": "0.000001",
+        "new": "0.000002"
+      }
+    ],
+    "DEMO-1200": [
+      {
+        "code": "M001",
+        "kind": "multi",
+        "key": "DEMO-1200 / DEMO-1200",
+        "field": "ext_qty",
+        "old": null,
+        "new": "1"
+      },
+      {
+        "code": "M001",
+        "kind": "multi",
+        "key": "DEMO-1200 / DEMO-2100",
+        "field": "ext_qty",
+        "old": null,
+        "new": "0.5"
+      },
+      {
+        "code": "M001",
+        "kind": "multi",
+        "key": "DEMO-1200 / DEMO-3100",
+        "field": "ext_qty",
+        "old": null,
+        "new": "0.000001"
+      },
+      {
+        "code": "M001",
+        "kind": "multi",
+        "key": "DEMO-1200 / DEMO-3101",
+        "field": "ext_qty",
+        "old": null,
+        "new": "3.75"
+      }
+    ]
+  },
+  "rollup": [
+    {
+      "top": "DEMO-1100",
+      "old_cost": "6.9584",
+      "new_cost": "4.9587",
+      "delta": "-1.9997",
+      "items": [
+        {
+          "item": "DEMO-3102",
+          "qty_effect": "-2.0000",
+          "price_effect": "+0.0000",
+          "total": "-2.0000"
+        },
+        {
+          "item": "DEMO-3101",
+          "qty_effect": "+0.0000",
+          "price_effect": "+0.0003",
+          "total": "+0.0003"
+        },
+        {
+          "item": "DEMO-3100",
+          "qty_effect": "+0.0000",
+          "price_effect": "+0.0000",
+          "total": "+0.0000"
+        }
+      ]
+    },
+    {
+      "top": "DEMO-1200",
+      "old_cost": "0.0000",
+      "new_cost": "9.0419",
+      "delta": "+9.0419",
+      "items": [
+        {
+          "item": "DEMO-1200",
+          "qty_effect": "+0.0000",
+          "price_effect": "+7.0000",
+          "total": "+7.0000"
+        },
+        {
+          "item": "DEMO-3101",
+          "qty_effect": "+0.0000",
+          "price_effect": "+1.8752",
+          "total": "+1.8752"
+        },
+        {
+          "item": "DEMO-2100",
+          "qty_effect": "+0.0000",
+          "price_effect": "+0.1667",
+          "total": "+0.1667"
+        },
+        {
+          "item": "DEMO-3100",
+          "qty_effect": "+0.0000",
+          "price_effect": "+0.0000",
+          "total": "+0.0000"
+        }
+      ]
+    }
+  ],
+  "change_count": 17
+}

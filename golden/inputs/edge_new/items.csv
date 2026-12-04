@@ -1,0 +1,8 @@
+item,rev,description,uom,make_buy,unit_cost
+DEMO-1100,B,"Demo top, edge",EA,make,1.00005
+DEMO-1200,A,Demo second top,EA,make,7
+DEMO-2100,A,Demo sub – v2,EA,make,0.33333
+DEMO-2101,A,Demo café part,EA,make,0.125
+DEMO-3100,A,Demo rod,EA,buy,0.00015
+DEMO-3101,A,Demo screw,EA,buy,0.50005
+DEMO-3103,A,Demo lonely,EA,make,1

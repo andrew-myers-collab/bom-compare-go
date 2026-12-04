@@ -1,0 +1,8 @@
+level,item,rev,qty,ext_qty,uom,description
+0,DEMO-1100,A,1,1,EA,"Demo top, edge"
+1,DEMO-2101,A,3,3,EA,Demo café part
+2,DEMO-3101,A,1,3,EA,Demo screw
+1,DEMO-2100,A,1,1,EA,Demo sub
+2,DEMO-3100,A,0.000001,0.000001,FT,Demo rod
+2,DEMO-3101,A,3.5,3.5,EA,Demo screw
+1,DEMO-3102,A,1,1,EA,Demo gone

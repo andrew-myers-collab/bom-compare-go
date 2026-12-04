@@ -1,0 +1,41 @@
+{
+  "snapshot": "golden/inputs/edge_old",
+  "findings": [
+    {
+      "code": "B021",
+      "severity": "error",
+      "key": "DEMO-2100 > DEMO-9999",
+      "message": "not in items.csv: DEMO-9999 (row 9)"
+    },
+    {
+      "code": "B022",
+      "severity": "error",
+      "key": "DEMO-1100 > DEMO-3101",
+      "message": "qty '0' is not a decimal above 0 (row 10)"
+    },
+    {
+      "code": "B023",
+      "severity": "warning",
+      "key": "DEMO-2100 > DEMO-3101",
+      "message": "2 lines with the same parent and child; qty summed"
+    },
+    {
+      "code": "B025",
+      "severity": "warning",
+      "key": "DEMO-3103",
+      "message": "make item has no child lines"
+    },
+    {
+      "code": "B026",
+      "severity": "warning",
+      "key": "DEMO-2101",
+      "message": "buy item has child lines"
+    },
+    {
+      "code": "B027",
+      "severity": "info",
+      "key": "DEMO-3103",
+      "message": "item is on no BOM line"
+    }
+  ]
+}

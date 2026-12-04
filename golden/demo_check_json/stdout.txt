@@ -1,0 +1,17 @@
+{
+  "snapshot": "samples/rev_b",
+  "findings": [
+    {
+      "code": "B024",
+      "severity": "warning",
+      "key": "DEMO-2003 > DEMO-3009",
+      "message": "line uom FT differs from item uom EA"
+    },
+    {
+      "code": "B027",
+      "severity": "info",
+      "key": "DEMO-3099",
+      "message": "item is on no BOM line"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+compare samples/rev_a samples/cycle --rollup

@@ -1,0 +1,1 @@
+check golden/inputs/edge_old --format json
